@@ -141,7 +141,7 @@ export default function Hero() {
             <div className="relative z-10">
               <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl shadow-slate-900/20">
                 <img
-                  src="/public/hero-img.avif"
+                  src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGRlbnRpc3R8ZW58MHx8MHx8fDA%3D"
                   alt="Modern Dental Clinic"
                   className="w-full h-auto sm:h-[600px] object-cover"
                 />
